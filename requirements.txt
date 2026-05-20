@@ -1,0 +1,17 @@
+requests
+pandas
+numpy
+scikit-learn
+mlflow
+evidently
+scipy
+twilio
+fastapi
+uvicorn
+prometheus-client
+APScheduler
+streamlit
+plotly
+joblib
+python-dotenv
+pydantic
